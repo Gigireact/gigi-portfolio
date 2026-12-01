@@ -18,6 +18,7 @@ import {
   SiGithub,
   SiExpress,
   SiMongoose,
+  SiPostgresql 
 } from "react-icons/si";
 
 function Techstack() {
@@ -80,8 +81,8 @@ function Techstack() {
         <p className="text-xl mt-2">Express</p>
       </div>
       <div className="tech-icons transition-transform duration-300 ease-in-out hover:scale-105">
-        <SiMongoose />
-        <p className="text-xl mt-2">Mongoose</p>
+        <SiPostgresql />
+        <p className="text-xl mt-2">PostgreSQL</p>
       </div>
 
       {/* Add more tech icons as needed */}
