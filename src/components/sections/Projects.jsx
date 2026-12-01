@@ -188,7 +188,7 @@ export const Projects = () => {
                 "Express.js",
                 "MongoDB",
                 "Paystack",
-                "Cloudinary",
+                "PostgreSql",
                 "..."
                 ].map(
                 (tech, key) => (
