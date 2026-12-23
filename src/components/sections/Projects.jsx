@@ -3,7 +3,7 @@ import Zapchat from "../../assets/zap pic.png";
 import ADweb from "../../assets/4Dweb.png";
 import Stayeasy from "../../assets/stayeasypic.png";
 import Tasktics from "../../assets/tasktics.png";
-import kobomarket from "../../assets/kobomarket.png";
+import whosabi from "../../assets/whosabipic1.png";
 
 export const Projects = () => {
   return (
@@ -96,22 +96,22 @@ export const Projects = () => {
             </div>
           </div>
 
-          {/* third project i.e kobomarket app*/}
+          {/* third project i.e whosabi app*/}
 
           <div className="p-6 justify-center items-center rounded-xl border border-white/10 hover:-translate-y-1 hover:border-purple-500/30 hover:shadow-[0_0_15px_rgba(128, 0, 128, 0.4)] transition">
             <h3 className="text-xl font-bold mb-2">
-              Kobo <span className="text-purple-500">Market</span> App{" "}
+              Who <span className="text-purple-500">Sabi</span> App{" "}
             </h3>
             <img
-              src={kobomarket}
-              alt="kobomarket pic"
+              src={whosabi}
+              alt="whosabi pic"
               className="w-full max-w-[250px] h-auto mx-auto my-4 object-contain"
             />
             <p className="text-white mb-4">
-              KoboMarket is an e-commerce platform where users can browse products, manage shopping carts, and place orders, with vendor management and admin approval features.
+              WhoSabi is a service marketplace that connects clients with skilled artisans and digital freelancers, allowing users to discover service providers, book services, manage payments, and build professional profiles, with provider verification and AI-powered features.
             </p>
             <div className="flex flex-wrap gap-2 mb-4">
-              {["React", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "..."].map((tech, key) => (
+              {["React", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Paystack", "..."].map((tech, key) => (
                 <span
                   key={key}
                   className="bg-purple-500/10 text-purple-500 py-1 px-3 rounded-full text-sm hover:bg-purple-500/20 hover:shadow-[0_0_15px_rgba(128, 0, 128, 0.4)] transition-all"
@@ -122,7 +122,7 @@ export const Projects = () => {
             </div>
             <div className="flex justify-between items-center">
               <a
-                href="https://kobomarket.vercel.app"
+                href="https://whosabi-nine.vercel.app/"
                 className="text-purple-400 hover:text-purple-300 transition-colors my-4"
               >
                 View Project →
@@ -182,8 +182,6 @@ export const Projects = () => {
             </p>
             <div className="flex flex-wrap gap-2 mb-4">
               {[
-                "React",
-                "Tailwind CSS",
                 "Node.js",
                 "Express.js",
                 "MongoDB",
